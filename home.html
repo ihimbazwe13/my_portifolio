@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="home.html" class="logo">MyPortfolio<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="navbar">
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle" class="theme-btn"
+            aria-label="Toggle dark mode">🌙</button>
+    </nav>
+</header>
+
+<main>
+<section class="hero">
+    <div class="hero-content reveal">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Your Name</span></h1>
+
+        <h2>Aspiring Software Developer</h2>
+
+        <p>
+            I am a passionate and creative computing student
+            interested in programming, web development,
+            database systems and modern technology.
+            I enjoy solving problems and developing
+            digital solutions that make life easier.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="project.html" class="btn">View My Projects</a>
+            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image reveal">
+        <img src="images/profile.jpg"
+             alt="My profile picture">
+    </div>
+</section>
+
+<section class="section intro">
+    <h2>What I Do</h2>
+    <p>
+        I combine creativity and technical knowledge
+        to build websites, software applications and
+        database-driven systems.
+    </p>
+
+    <div class="cards">
+        <article class="card">
+            <h3>Web Development</h3>
+            <p>Creating responsive websites using HTML, CSS and JavaScript.</p>
+        </article>
+
+        <article class="card">
+            <h3>Programming</h3>
+            <p>Developing logical solutions using C, C++ and Python.</p>
+        </article>
+
+        <article class="card">
+            <h3>Database Systems</h3>
+            <p>Designing and managing organized database systems.</p>
+        </article>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Your Name. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
