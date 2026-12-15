@@ -27,39 +27,42 @@
 </header>
 
 <main class="section">
- <section id="contact">
-        <h2>Contact Me</h2>
+    <h1 class="page-title">Contact <span>Me</span></h1>
 
-        <p>Email: ihimbazwemugenzi1.com</p>
+    <p class="section-description">
+        Have a question, project idea or opportunity?
+        Feel free to get in touch.
+    </p>
+
+    <div class="contact-container reveal">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p><strong>Email:</strong> yourname@example.com</p>
+            <p><strong>Location:</strong> Rwanda</p>
+            <p><strong>Profession:</strong> Computing Student</p>
+        </div>
 
         <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Your Full Name" required>
 
-            <input
-                type="text"
-                id="name"
-                placeholder="Your Name"
-                required
-            >
+            <input type="email" id="email"
+                placeholder="Your Email Address" required>
 
-            <input
-                type="email"
-                id="email"
-                placeholder="Your Email"
-                required
-            >
+            <input type="text" id="subject"
+                placeholder="Subject" required>
 
-            <textarea
-                id="message"
-                placeholder="Your Message"
-                required
-            ></textarea>
+            <textarea id="message"
+                placeholder="Write your message..." rows="6"
+                required></textarea>
 
-            <button type="submit">Send Message</button>
+            <button type="submit" class="btn">Send Message</button>
 
+            <p id="formStatus" aria-live="polite"></p>
         </form>
 
-        <p id="response"></p>
-    </section>
+    </div>
 </main>
 
 <footer>
@@ -68,3 +71,4 @@
 
 </body>
 </html>
+
